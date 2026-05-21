@@ -1,0 +1,32 @@
+# --- JARs de mods: NUNCA commitar. O packwiz baixa no build/deploy. ---
+*.jar
+
+# --- Artefatos de build ---
+/dist/
+*.zip
+*.tar.gz
+
+# --- Dados de runtime / mundo (caso o pack seja executado dentro do repo) ---
+world/
+logs/
+crash-reports/
+*.log
+
+# --- Caches ---
+.cache/
+.packwiz-cache/
+
+# --- Segredos e config de produção (ver server-docs/CLAUDE.md) ---
+server.properties
+*.rcon*
+.env
+ops.json
+whitelist.json
+banned-*.json
+usercache.json
+usernamecache.json
+
+# --- Anotações locais e arquivos de sistema ---
+*.local.md
+*.bak
+.DS_Store
