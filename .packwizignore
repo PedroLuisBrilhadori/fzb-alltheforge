@@ -1,0 +1,13 @@
+# Arquivos que o packwiz NÃO deve indexar no pack (formato estilo .gitignore).
+# Mantém docs, scripts e metadados de repositório fora de index.toml.
+.git/
+.github/
+docs/
+scripts/
+dist/
+README.md
+CHANGELOG.md
+LICENSE.md
+.gitignore
+.gitattributes
+.packwizignore
